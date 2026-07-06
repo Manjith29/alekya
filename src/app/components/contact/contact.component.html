@@ -1,0 +1,126 @@
+<section id="contact" class="px-6 py-24 md:py-32" aria-label="Contact">
+  <div class="mx-auto max-w-3xl">
+    <app-section-heading
+      eyebrow="Contact"
+      title="Let's build something together"
+      subtitle="Whether you're hiring, collaborating, or just want to talk shop about .NET and Angular — reach out."
+    ></app-section-heading>
+
+    <div [appRevealOnScroll]="0" class="rounded-xl2 border border-[rgb(var(--border))] bg-[rgb(var(--surface))] p-6 sm:p-10">
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <a
+          [href]="'mailto:' + personalInfo.email"
+          class="flex items-center gap-3 rounded-xl border border-[rgb(var(--border))] p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-lavender-400"
+        >
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-lavender-100 text-lavender-600 dark:bg-lavender-900/40 dark:text-lavender-300">
+            <svg lucideMail [size]="18"></svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-xs font-medium uppercase tracking-wide text-[rgb(var(--text-muted))]">Email</p>
+            <p class="truncate text-sm font-semibold text-[rgb(var(--text))]">{{ personalInfo.email }}</p>
+          </div>
+        </a>
+
+        <a
+          [href]="'tel:' + personalInfo.phone"
+          class="flex items-center gap-3 rounded-xl border border-[rgb(var(--border))] p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-lavender-400"
+        >
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-lavender-100 text-lavender-600 dark:bg-lavender-900/40 dark:text-lavender-300">
+            <svg lucidePhone [size]="18"></svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-xs font-medium uppercase tracking-wide text-[rgb(var(--text-muted))]">Phone</p>
+            <p class="truncate text-sm font-semibold text-[rgb(var(--text))]">{{ personalInfo.phone }}</p>
+          </div>
+        </a>
+
+        <a
+          [href]="personalInfo.linkedin"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-3 rounded-xl border border-[rgb(var(--border))] p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-lavender-400"
+        >
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-lavender-100 text-lavender-600 dark:bg-lavender-900/40 dark:text-lavender-300">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zM7.114 20.452H3.558V9h3.556v11.452z" />
+            </svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-xs font-medium uppercase tracking-wide text-[rgb(var(--text-muted))]">LinkedIn</p>
+            <p class="truncate text-sm font-semibold text-[rgb(var(--text))]">alekya-kurapati</p>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-3 rounded-xl border border-[rgb(var(--border))] p-4">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-lavender-100 text-lavender-600 dark:bg-lavender-900/40 dark:text-lavender-300">
+            <svg lucideMapPin [size]="18"></svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-xs font-medium uppercase tracking-wide text-[rgb(var(--text-muted))]">Location</p>
+            <p class="truncate text-sm font-semibold text-[rgb(var(--text))]">{{ personalInfo.location }}</p>
+          </div>
+        </div>
+
+        <!--
+          TODO(alekya): once your GitHub profile is ready, uncomment this block,
+          set personalInfo.github in portfolio-data.ts, and add the LucideGithub-equivalent
+          inline SVG (lucide dropped brand icons — reuse the LinkedIn pattern above).
+        -->
+        <!--
+        <a
+          [href]="'https://github.com/' + personalInfo.github"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex items-center gap-3 rounded-xl border border-[rgb(var(--border))] p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-lavender-400"
+        >
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-lavender-100 text-lavender-600 dark:bg-lavender-900/40 dark:text-lavender-300">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+              <path d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.94 3.2 9.13 7.65 10.61.56.1.76-.24.76-.54v-2.1c-3.11.68-3.77-1.34-3.77-1.34-.5-1.29-1.24-1.63-1.24-1.63-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.16 1.71 1.16 1 1.71 2.63 1.22 3.27.93.1-.72.39-1.22.71-1.5-2.48-.28-5.1-1.24-5.1-5.52 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.1 1.15a10.7 10.7 0 0 1 5.64 0c2.15-1.45 3.1-1.15 3.1-1.15.62 1.54.23 2.68.11 2.96.72.78 1.16 1.78 1.16 3 0 4.29-2.63 5.23-5.13 5.51.4.35.76 1.03.76 2.09v3.1c0 .3.2.65.77.54 4.44-1.48 7.64-5.67 7.64-10.61C23.02 5.24 18.27.5 12 .5z" />
+            </svg>
+          </span>
+          <div class="min-w-0">
+            <p class="text-xs font-medium uppercase tracking-wide text-[rgb(var(--text-muted))]">GitHub</p>
+            <p class="truncate text-sm font-semibold text-[rgb(var(--text))]">github.com/{{ personalInfo.github }}</p>
+          </div>
+        </a>
+        -->
+      </div>
+
+      <div class="mt-6 flex flex-wrap gap-3">
+        <button
+          type="button"
+          (click)="copyEmail()"
+          class="inline-flex items-center gap-2 rounded-full border border-[rgb(var(--border))] px-5 py-2.5 text-sm font-semibold text-[rgb(var(--text))] transition-all hover:-translate-y-0.5 hover:border-lavender-400"
+        >
+          @if (copied()) {
+            <svg lucideCheck [size]="16"></svg>
+            Copied!
+          } @else {
+            <svg lucideCopy [size]="16"></svg>
+            Copy Email
+          }
+        </button>
+
+        <button
+          type="button"
+          (click)="downloadVCard()"
+          class="inline-flex items-center gap-2 rounded-full border border-[rgb(var(--border))] px-5 py-2.5 text-sm font-semibold text-[rgb(var(--text))] transition-all hover:-translate-y-0.5 hover:border-lavender-400"
+        >
+          <svg lucideDownload [size]="16"></svg>
+          Save Contact
+        </button>
+
+        <a
+          [href]="personalInfo.resumeFile"
+          download
+          class="inline-flex items-center gap-2 rounded-full bg-lavender-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-lavender-600/25 transition-all hover:-translate-y-0.5 hover:bg-lavender-700"
+        >
+          <svg lucideDownload [size]="16"></svg>
+          Download Resume
+        </a>
+      </div>
+
+      <p class="mt-6 text-sm text-[rgb(var(--text-muted))]">{{ personalInfo.responseTime }}</p>
+    </div>
+  </div>
+</section>

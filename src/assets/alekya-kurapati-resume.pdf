@@ -1,0 +1,124 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 4482 >>
+stream
+BT /F2 22 Tf 54 738 Td (Alekya Kurapati) Tj ET
+BT /F1 9.5 Tf 54 704.3 Td (.NET Developer  |  Urbandale, Iowa, USA) Tj ET
+BT /F1 9.5 Tf 54 690.4749999999999 Td (Phone: +1 217-953-5385   Email: alekyak89@gmail.com   LinkedIn: linkedin.com/in/alekya-kurapati-81259b338) Tj ET
+0.75 w 54 668.6499999999999 m 558 668.6499999999999 l S
+BT /F2 12.5 Tf 54 652.6499999999999 Td (PROFESSIONAL SUMMARY) Tj ET
+0.75 w 54 643.7749999999999 m 558 643.7749999999999 l S
+BT /F1 10 Tf 54 633.7749999999999 Td (-  Full-stack developer with 2+ years of professional experience in application development using .NET, Angular,) Tj ET
+BT /F1 10 Tf 54 620.2749999999999 Td (   and SQL Server.) Tj ET
+BT /F1 10 Tf 54 604.7749999999999 Td (-  Experience in front-end development using Angular and back-end development using .NET Core, ASP.NET) Tj ET
+BT /F1 10 Tf 54 591.2749999999999 Td (   MVC, and Entity Framework.) Tj ET
+BT /F1 10 Tf 54 575.7749999999999 Td (-  Experience in developing, testing, and maintaining web-based applications following defined technical) Tj ET
+BT /F1 10 Tf 54 562.2749999999999 Td (   requirements.) Tj ET
+BT /F1 10 Tf 54 546.7749999999999 Td (-  Experience working with SQL Server for data storage, retrieval, and application support.) Tj ET
+BT /F1 10 Tf 54 531.2749999999999 Td (-  Experience using Azure DevOps for build and deployment processes, including CI/CD pipelines.) Tj ET
+BT /F1 10 Tf 54 515.7749999999999 Td (-  Experience using Git for source code version control and team collaboration.) Tj ET
+BT /F1 10 Tf 54 500.27499999999986 Td (-  Experience using development tools including Visual Studio, Visual Studio Code, and Azure Data Studio.) Tj ET
+BT /F1 10 Tf 54 484.77499999999986 Td (-  Working knowledge of the Software Development Life Cycle \(SDLC\), including requirements analysis,) Tj ET
+BT /F1 10 Tf 54 471.27499999999986 Td (   development, testing, deployment, and maintenance.) Tj ET
+BT /F1 10 Tf 54 455.77499999999986 Td (-  Experience working in Agile/Scrum development environments, including participation in daily stand-ups and) Tj ET
+BT /F1 10 Tf 54 442.27499999999986 Td (   sprint planning meetings.) Tj ET
+BT /F1 10 Tf 54 426.77499999999986 Td (-  Experience collaborating with cross-functional teams, including developers, QA teams, and business) Tj ET
+BT /F1 10 Tf 54 413.27499999999986 Td (   stakeholders.) Tj ET
+BT /F2 12.5 Tf 54 383.77499999999986 Td (TECHNICAL SKILLS) Tj ET
+0.75 w 54 374.89999999999986 m 558 374.89999999999986 l S
+BT /F1 10 Tf 54 364.89999999999986 Td (Programming Languages: C#, JavaScript, TypeScript) Tj ET
+BT /F1 10 Tf 54 350.39999999999986 Td (Frameworks & Technologies: .NET Framework, .NET Core, ASP.NET MVC, ASP.NET Core, Entity Framework) Tj ET
+BT /F1 10 Tf 54 335.89999999999986 Td (Frontend Technologies: Angular \(8, 14, 16, 18\), HTML, CSS) Tj ET
+BT /F1 10 Tf 54 321.39999999999986 Td (Databases: SQL Server) Tj ET
+BT /F1 10 Tf 54 306.89999999999986 Td (Cloud & DevOps: Microsoft Azure, Azure DevOps, CI/CD Pipelines, Azure WebJobs) Tj ET
+BT /F1 10 Tf 54 292.39999999999986 Td (Version Control: Git) Tj ET
+BT /F1 10 Tf 54 277.89999999999986 Td (Development Tools: Visual Studio, Visual Studio Code, Azure Data Studio) Tj ET
+BT /F1 10 Tf 54 263.39999999999986 Td (Testing Frameworks: xUnit, Jasmine) Tj ET
+BT /F2 12.5 Tf 54 234.89999999999986 Td (EDUCATION) Tj ET
+0.75 w 54 226.02499999999986 m 558 226.02499999999986 l S
+BT /F1 10 Tf 54 216.02499999999986 Td (Master of Science in Management Information Systems - Fall 2022 to Spring 2023) Tj ET
+BT /F1 10 Tf 54 201.52499999999986 Td (University of Illinois Springfield, U.S.A) Tj ET
+BT /F2 12.5 Tf 54 173.02499999999986 Td (PROFESSIONAL EXPERIENCE) Tj ET
+0.75 w 54 164.14999999999986 m 558 164.14999999999986 l S
+BT /F2 11.5 Tf 54 154.14999999999986 Td (Corteva Agriscience) Tj ET
+BT /F1 10 Tf 449.62 155.14999999999986 Td (February 2025 - Present) Tj ET
+BT /F1 10 Tf 54 136.62499999999986 Td (.NET Developer) Tj ET
+BT /F1 10 Tf 54 122.12499999999986 Td (-  Design, develop, and maintain backend application components using C# and .NET 10.) Tj ET
+BT /F1 10 Tf 54 106.62499999999986 Td (-  Develop frontend components using Angular 18 in accordance with defined application requirements.) Tj ET
+BT /F1 10 Tf 54 91.12499999999986 Td (-  Implement Azure WebJobs to support background processing and automated system tasks.) Tj ET
+BT /F1 10 Tf 54 75.62499999999986 Td (-  Integrate third-party APIs to support document processing and data exchange.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3578 >>
+stream
+BT /F1 10 Tf 54 738 Td (-  Utilize .NET libraries, including BarcodeLib, GemBox.Spreadsheet, and iTextSharp for document generation) Tj ET
+BT /F1 10 Tf 54 724.5 Td (   and processing.) Tj ET
+BT /F1 10 Tf 54 709 Td (-  Implement scalable background services using Microsoft.Extensions.Hosting and caching mechanisms.) Tj ET
+BT /F1 10 Tf 54 693.5 Td (-  Perform unit and integration testing to ensure application functionality and reliability.) Tj ET
+BT /F1 10 Tf 54 678 Td (-  Debug and resolve application issues related to performance, WebJob execution, and system stability.) Tj ET
+BT /F1 10 Tf 54 662.5 Td (-  Participate in Agile ceremonies including sprint planning, daily stand-ups, and code reviews.) Tj ET
+BT /F1 10 Tf 54 647 Td (-  Document technical workflows, deployment steps, and application functionality.) Tj ET
+BT /F1 10 Tf 54 631.5 Td (Environment: C#, .NET 10, ASP.NET Core, Angular 18, Azure WebJobs, BarcodeLib, GemBox.Spreadsheet,) Tj ET
+BT /F1 10 Tf 54 617 Td (iTextSharp, SQL Server, Git, Microsoft Azure, Visual Studio) Tj ET
+BT /F2 11.5 Tf 54 594.5 Td (Tata Consultancy Services \(TCS\), Hyderabad, India) Tj ET
+BT /F1 10 Tf 463.49 595.5 Td (Aug 2021 - Aug 2022) Tj ET
+BT /F1 10 Tf 54 576.975 Td (.NET Developer) Tj ET
+BT /F1 10 Tf 54 562.475 Td (-  Developed web applications using .NET Core, ASP.NET MVC, and Angular 8.) Tj ET
+BT /F1 10 Tf 54 546.975 Td (-  Implemented data access logic using Entity Framework and SQL Server.) Tj ET
+BT /F1 10 Tf 54 531.475 Td (-  Supported CI/CD pipelines using Azure DevOps.) Tj ET
+BT /F1 10 Tf 54 515.975 Td (-  Conducted unit testing using xUnit and frontend testing using Jasmine.) Tj ET
+BT /F1 10 Tf 54 500.475 Td (-  Collaborated with QA teams to resolve defects and improve application quality.) Tj ET
+BT /F1 10 Tf 54 484.975 Td (-  Implemented authentication and authorization using ASP.NET Identity.) Tj ET
+BT /F1 10 Tf 54 469.475 Td (-  Optimized application performance through code refactoring and database tuning.) Tj ET
+BT /F1 10 Tf 54 453.975 Td (-  Participated in Agile/Scrum development processes.) Tj ET
+BT /F1 10 Tf 54 438.475 Td (Environment: .NET Core, ASP.NET MVC, Angular 8, Entity Framework, SQL Server, Azure DevOps, Git, Visual) Tj ET
+BT /F1 10 Tf 54 423.975 Td (Studio, VS Code) Tj ET
+BT /F2 11.5 Tf 54 401.475 Td (Capgemini, Hyderabad, India) Tj ET
+BT /F1 10 Tf 464.06 402.475 Td (May 2020 - Jan 2021) Tj ET
+BT /F1 10 Tf 54 383.95000000000005 Td (Software Engineering Intern) Tj ET
+BT /F1 10 Tf 54 369.45000000000005 Td (-  Assisted in development and maintenance of .NET-based applications.) Tj ET
+BT /F1 10 Tf 54 353.95000000000005 Td (-  Supported debugging, testing, and enhancement of existing software modules.) Tj ET
+BT /F1 10 Tf 54 338.45000000000005 Td (-  Participated in Agile sprint meetings and development activities.) Tj ET
+BT /F1 10 Tf 54 322.95000000000005 Td (-  Collaborated with senior developers to implement application features.) Tj ET
+BT /F1 10 Tf 54 307.45000000000005 Td (-  Learned and applied software development best practices.) Tj ET
+BT /F1 10 Tf 54 291.95000000000005 Td (-  Adapted to a fast-paced and dynamic work environment, maintaining flexibility and professionalism.) Tj ET
+BT /F1 10 Tf 54 276.45000000000005 Td (-  Worked in an Agile/Scrum development process, effectively handling work in sprints and participating in) Tj ET
+BT /F1 10 Tf 54 262.95000000000005 Td (   stand-ups and sprint planning sessions.) Tj ET
+BT /F1 10 Tf 54 247.45000000000005 Td (Environment: .NET Framework, C#, ASP.NET, SQL Server, Visual Studio, Git, Agile/Scrum) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000004799 00000 n 
+0000004935 00000 n 
+0000008564 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8700
+%%EOF

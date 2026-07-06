@@ -1,0 +1,112 @@
+<header
+  class="fixed inset-x-0 top-0 z-50 transition-all duration-300"
+  [ngClass]="[
+    scrolled() ? 'bg-[rgb(var(--bg))]/70 backdrop-blur-xl shadow-sm border-b border-[rgb(var(--border))]' : 'border-b border-transparent',
+    pastHero() ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0 pointer-events-none'
+  ]"
+  [attr.aria-hidden]="!pastHero()"
+>
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4" aria-label="Primary">
+    <a
+      href="#home"
+      (click)="scrollTo('home', $event)"
+      class="flex items-center"
+      aria-label="Alekya Kurapati - back to top"
+    >
+      <img
+        [src]="theme.isDark() ? 'assets/dark-mode-logo.png' : 'assets/light-mode-logo.png'"
+        alt="Alekya Kurapati logo"
+        class="h-10 w-10 rounded-lg object-cover"
+      />
+    </a>
+
+    <ul class="hidden items-center gap-1 md:flex">
+      @for (link of navLinks; track link.href) {
+        <li>
+          <a
+            [href]="'#' + link.href"
+            (click)="scrollTo(link.href, $event)"
+            class="relative rounded-full px-4 py-2 text-sm font-medium transition-colors duration-200 hover:text-lavender-600 dark:hover:text-lavender-300"
+            [ngClass]="scrollSpy.activeSection() === link.href ? 'text-lavender-600 dark:text-lavender-300' : 'text-[rgb(var(--text-muted))]'"
+            [attr.aria-current]="scrollSpy.activeSection() === link.href ? 'page' : null"
+          >
+            {{ link.label }}
+            @if (scrollSpy.activeSection() === link.href) {
+              <span class="absolute inset-x-4 -bottom-0.5 h-0.5 rounded-full bg-lavender-600 dark:bg-lavender-300"></span>
+            }
+          </a>
+        </li>
+      }
+    </ul>
+
+    <div class="flex items-center gap-2">
+      <button
+        type="button"
+        (click)="theme.cyclePreference()"
+        class="rounded-full p-2.5 text-[rgb(var(--text-muted))] transition-colors hover:bg-[rgb(var(--bg-soft))] hover:text-lavender-600 dark:hover:text-lavender-300"
+        [attr.aria-label]="'Theme: ' + theme.preference() + '. Click to change.'"
+        title="Theme: {{ theme.preference() }}"
+      >
+        @switch (theme.preference()) {
+          @case ('light') { <svg lucideSun [size]="18"></svg> }
+          @case ('dark') { <svg lucideMoon [size]="18"></svg> }
+          @default { <svg lucideLaptop [size]="18"></svg> }
+        }
+      </button>
+
+      <a
+        [href]="personalInfo.resumeFile"
+        download
+        class="hidden rounded-full bg-lavender-600 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-lavender-600/25 transition-all hover:-translate-y-0.5 hover:bg-lavender-700 hover:shadow-lg sm:inline-flex"
+      >
+        Resume
+      </a>
+
+      <button
+        type="button"
+        class="rounded-full p-2.5 text-[rgb(var(--text-muted))] hover:bg-[rgb(var(--bg-soft))] md:hidden"
+        (click)="toggleMobile()"
+        [attr.aria-expanded]="mobileOpen()"
+        aria-controls="mobile-menu"
+        aria-label="Toggle navigation menu"
+      >
+        @if (mobileOpen()) {
+          <svg lucideX [size]="22"></svg>
+        } @else {
+          <svg lucideMenu [size]="22"></svg>
+        }
+      </button>
+    </div>
+  </nav>
+
+  @if (mobileOpen()) {
+    <div
+      id="mobile-menu"
+      class="border-t border-[rgb(var(--border))] bg-[rgb(var(--bg))]/95 backdrop-blur-xl md:hidden"
+    >
+      <ul class="flex flex-col gap-1 px-6 py-4">
+        @for (link of navLinks; track link.href) {
+          <li>
+            <a
+              [href]="'#' + link.href"
+              (click)="scrollTo(link.href, $event)"
+              class="block rounded-lg px-3 py-2.5 text-base font-medium text-[rgb(var(--text))] transition-colors hover:bg-[rgb(var(--bg-soft))]"
+              [class.text-lavender-600]="scrollSpy.activeSection() === link.href"
+            >
+              {{ link.label }}
+            </a>
+          </li>
+        }
+        <li class="pt-2">
+          <a
+            [href]="personalInfo.resumeFile"
+            download
+            class="block rounded-lg bg-lavender-600 px-3 py-2.5 text-center text-base font-semibold text-white"
+          >
+            Download Resume
+          </a>
+        </li>
+      </ul>
+    </div>
+  }
+</header>

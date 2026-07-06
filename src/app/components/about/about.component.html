@@ -1,0 +1,65 @@
+<section id="about" class="px-6 py-24 md:py-32" aria-label="About me">
+  <div class="mx-auto max-w-6xl">
+    <app-section-heading
+      eyebrow="About Me"
+      title="The story behind the code"
+      subtitle="A quick look at my journey, what drives me, and what I bring to a team."
+    ></app-section-heading>
+
+    <div class="grid grid-cols-1 gap-12 md:grid-cols-5 md:gap-16">
+      <div [appRevealOnScroll]="0" class="md:col-span-2">
+        <div class="sticky top-28">
+          <div
+            class="relative mx-auto aspect-square w-full max-w-sm overflow-hidden rounded-xl2 border border-[rgb(var(--border))] shadow-xl"
+          >
+            <img
+              src="assets/images/profile.jpg"
+              alt="Portrait of Alekya Kurapati"
+              class="h-full w-full object-cover object-[50%_55%]"
+              loading="lazy"
+              width="667"
+              height="1000"
+            />
+          </div>
+
+          <div class="mx-auto mt-8 max-w-sm rounded-xl2 border border-[rgb(var(--border))] bg-[rgb(var(--surface))] p-6">
+            <h3 class="flex items-center gap-2 font-display text-base font-semibold text-[rgb(var(--text))]">
+              <svg lucideSparkles [size]="18" class="text-lavender-600 dark:text-lavender-300"></svg>
+              Education
+            </h3>
+            @for (entry of education; track entry.school) {
+              <div class="mt-3">
+                <p class="text-sm font-semibold text-[rgb(var(--text))]">{{ entry.degree }}</p>
+                <p class="text-sm text-[rgb(var(--text-muted))]">{{ entry.school }}</p>
+                <p class="mt-1 text-xs font-medium uppercase tracking-wide text-lavender-600 dark:text-lavender-300">
+                  {{ entry.start }} – {{ entry.end }}
+                </p>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+
+      <div class="md:col-span-3">
+        <div class="space-y-5">
+          @for (paragraph of story.paragraphs; track $index) {
+            <p [appRevealOnScroll]="$index * 80" class="leading-relaxed text-[rgb(var(--text-muted))]">
+              {{ paragraph }}
+            </p>
+          }
+        </div>
+
+        <div [appRevealOnScroll]="200" class="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2">
+          @for (strength of story.strengths; track strength) {
+            <div
+              class="flex items-start gap-3 rounded-xl border border-[rgb(var(--border))] bg-[rgb(var(--surface))] p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-lavender-400"
+            >
+              <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-lavender-500"></span>
+              <span class="text-sm text-[rgb(var(--text))]">{{ strength }}</span>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
